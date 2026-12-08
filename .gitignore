@@ -1,0 +1,9 @@
+# Freebuff local state (not part of the project)
+.freebuff/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
